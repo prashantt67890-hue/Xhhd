@@ -1,0 +1,2 @@
+# Canonical hostname and HTTPS redirects should be configured at the hosting/DNS edge.
+# These legacy-path examples may be extended only after checking existing traffic and URLs.

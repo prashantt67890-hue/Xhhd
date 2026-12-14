@@ -1,0 +1,15 @@
+{
+  "name": "Arwallet Guide",
+  "short_name": "Arwallet Guide",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbfcf9",
+  "theme_color": "#fbfcf9",
+  "icons": [
+    {
+      "src": "/assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
